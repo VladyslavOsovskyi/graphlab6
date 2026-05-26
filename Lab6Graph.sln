@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab6Graph", "Lab4Graph\Lab6Graph.csproj", "{90B3624D-DF29-45B1-9753-DB6F61F6EDA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90B3624D-DF29-45B1-9753-DB6F61F6EDA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90B3624D-DF29-45B1-9753-DB6F61F6EDA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90B3624D-DF29-45B1-9753-DB6F61F6EDA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90B3624D-DF29-45B1-9753-DB6F61F6EDA4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE6570CB-9C13-42DF-AA3A-99A7A8C7B510}
+	EndGlobalSection
+EndGlobal

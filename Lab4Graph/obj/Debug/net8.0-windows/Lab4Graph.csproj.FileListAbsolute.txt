@@ -1,0 +1,16 @@
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\bin\Debug\net8.0-windows\Lab4Graph.exe
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\bin\Debug\net8.0-windows\Lab4Graph.deps.json
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\bin\Debug\net8.0-windows\Lab4Graph.runtimeconfig.json
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\bin\Debug\net8.0-windows\Lab4Graph.dll
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\bin\Debug\net8.0-windows\Lab4Graph.pdb
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\Lab4Graph.Form1.resources
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\Lab4Graph.csproj.GenerateResource.cache
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\Lab4Graph.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\Lab4Graph.AssemblyInfoInputs.cache
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\Lab4Graph.AssemblyInfo.cs
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\Lab4Graph.csproj.CoreCompileInputs.cache
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\Lab4Graph.dll
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\refint\Lab4Graph.dll
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\Lab4Graph.pdb
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\Lab4Graph.genruntimeconfig.cache
+C:\Users\l\Documents\чну\VISUAL STUDIO\Lab4Graph\Lab4Graph\obj\Debug\net8.0-windows\ref\Lab4Graph.dll
